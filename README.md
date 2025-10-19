@@ -24,7 +24,7 @@ A professional, production-ready toolkit for sales forecasting featuring the M5 
 ### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/sales-forecasting.git
+git clone https://github.com/Ananthu-V-R/sales-forecasting.git
 cd sales-forecasting
 
 # Create virtual environment
